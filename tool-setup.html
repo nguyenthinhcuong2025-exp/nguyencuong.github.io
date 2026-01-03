@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=5">
+    <meta name="theme-color" content="#030014">
+    <title>Tool Setup | China00</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.2.1/css/all.min.css">
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+    <canvas id="matrixCanvas"></canvas>
+    <canvas id="particlesCanvas"></canvas>
+
+    <nav class="navbar glass-panel">
+        <a href="index.html" class="logo"><i class="fa-solid fa-terminal"></i> China00</a>
+        <button class="menu-toggle"><i class="fas fa-bars"></i></button>
+        <ul class="nav-links" id="navLinks">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="skills.html">Skills</a></li>
+            <li><a href="connect.html">Connect</a></li>
+            <li><a href="tool-setup.html" class="active">Tool Setup</a></li>
+            <li><a href="download.html">Downloads</a></li>
+        </ul>
+    </nav>
+
+    <div class="container">
+        <div class="glass-panel reveal" style="grid-column: 1 / -1; padding: 40px;">
+            <h2 class="section-title" style="justify-content: center;">Tool Setup Protocols</h2>
+            <p style="text-align: center; color: var(--c-text-muted); margin-bottom: 40px;">Select your environment
+                platform.</p>
+
+            <!-- TERMUX -->
+            <div style="margin-bottom: 50px;">
+                <h3 class="neon-text-gradient"><i class="fab fa-android"></i> 1. TERMUX SETUP (Android)</h3>
+                <p>Environment setup for Android devices via Termux.</p>
+
+                <div class="code-block">
+                    <pre><code>termux-setup-storage && apt update && apt upgrade && pkg install php && pkg install python && pip install requests && pip install bs4 && pip install colorama && pip install pystyle && pip install selenium && pip install pycurl && pip install beautifulsoup4 && pip install inquirer && pip install pillow && pip install console && pkg install git && pip install pystyle && pip install mechanize && pip install zlapi && pip install pycrypto</code></pre>
+                </div>
+                <p style="color: var(--c-accent); font-size: 0.9rem;">>> Type 'y' when prompted.</p>
+
+                <h4 style="margin-top: 20px; color: #fff;">Execute Tool:</h4>
+                <div class="code-block">
+                    <pre><code>cd /sdcard
+cd download
+python c25tool.py</code></pre>
+                </div>
+                <a href="https://youtu.be/2TblYLFWEps?si=dswgEs7wOdj06wxG" target="_blank" class="download-btn"
+                    style="font-size: 0.8rem;">Watch Tutorial</a>
+            </div>
+
+            <!-- ISH -->
+            <div style="margin-bottom: 50px;">
+                <h3 class="neon-text-gradient"><i class="fab fa-apple"></i> 2. ISH SETUP (iOS)</h3>
+                <p>Setup for iOS devices using iSH Shell.</p>
+                <div class="code-block">
+                    <pre><code>apk add py3-pip
+pip install requests
+pip install bs4
+pip install pystyle
+pip install mechanize</code></pre>
+                </div>
+                <h4 style="margin-top: 20px; color: #fff;">Run Command:</h4>
+                <div class="code-block">
+                    <pre><code>python3 filename.py</code></pre>
+                </div>
+            </div>
+
+            <!-- PC -->
+            <div>
+                <h3 class="neon-text-gradient"><i class="fab fa-windows"></i> 3. PC SETUP (Windows)</h3>
+                <p>Setup for Windows Environment.</p>
+                <div class="code-block">
+                    <pre><code>python --version && pip install --upgrade pip && pip install requests && pip install colorama && pip install bs4 && pip install beautifulsoup4 && pip install Anime && pip install pystyle && pip install zlapi && pip install pycrypto && pip install webdriver_manager && pip install selenium && pip install mechanize</code></pre>
+                </div>
+                <h4 style="margin-top: 20px; color: #fff;">Run Command:</h4>
+                <div class="code-block">
+                    <pre><code>cd desktop
+python c25tool.py</code></pre>
+                </div>
+            </div>
+
+        </div>
+    </div>
+
+    <footer class="footer">
+        <div><i class="fas fa-rocket"></i> EXPERIENCE THE FUTURE</div>
+    </footer>
+</body>
+
+</html>

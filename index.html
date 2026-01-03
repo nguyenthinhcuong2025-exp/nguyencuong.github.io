@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=5">
+    <meta name="theme-color" content="#030014">
+    <title>China00 | Full Stack Developer</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.2.1/css/all.min.css">
+    <!-- Font Awesome for Icons -->
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+    <!-- Background Layers -->
+    <canvas id="matrixCanvas"></canvas>
+    <canvas id="particlesCanvas"></canvas>
+
+    <!-- Floating Navigation -->
+    <nav class="navbar glass-panel">
+        <a href="index.html" class="logo">
+            <i class="fa-solid fa-terminal"></i> China00
+        </a>
+        <button class="menu-toggle" aria-label="Toggle navigation">
+            <i class="fas fa-bars"></i>
+        </button>
+        <ul class="nav-links" id="navLinks">
+            <li><a href="index.html" class="active">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="skills.html">Skills</a></li>
+            <li><a href="connect.html">Connect</a></li>
+            <li><a href="tool-setup.html">Tool Setup</a></li>
+            <li><a href="download.html">Downloads</a></li>
+        </ul>
+    </nav>
+
+    <div class="container">
+        <!-- LEFT COLUMN: Avatar & Contact -->
+        <div class="avatar-section">
+            <div class="avatar-card" data-tilt>
+                <div class="avatar-img-wrapper">
+                    <img src="https://i.pinimg.com/564x/eb/57/6f/eb576ff023487bcb1fa3ad61ee7b23ee.jpg"
+                        alt="China00 Avatar">
+                </div>
+                <div class="name">
+                    <h1>China00</h1>
+                    <div class="specialize" id="typing-text">Developer</div> <!-- Typing effect target -->
+                </div>
+
+                <ul class="contact-list">
+                    <li><i class="fas fa-map-marker-alt"></i> Lâm Đồng - Việt Nam</li>
+                    <li><i class="fas fa-calendar-alt"></i> 25/12/2010</li>
+                    <li><i class="fas fa-phone"></i> +84 130 929 25</li>
+                    <li><i class="fas fa-envelope"></i> a07128226@gmail.com</li>
+                    <li><i class="fab fa-facebook"></i> facebook.com/cuong.nguyen</li>
+                </ul>
+            </div>
+        </div>
+
+        <!-- RIGHT COLUMN: Info, Experience, Projects -->
+        <div class="main-content">
+
+            <!-- VIRTUAL CMD TERMINAL (Moved Here) -->
+            <div class="terminal-section reveal delay-100" style="margin-top:0; grid-column: auto;">
+                <div class="terminal-window" data-tilt>
+                    <div class="terminal-header">
+                        <div style="display:flex; gap:6px;">
+                            <span style="width:12px; height:12px; background:#ff5f56; border-radius:50%;"></span>
+                            <span style="width:12px; height:12px; background:#ffbd2e; border-radius:50%;"></span>
+                            <span style="width:12px; height:12px; background:#27c93f; border-radius:50%;"></span>
+                        </div>
+                        <span class="terminal-title">Administrator: Command Prompt</span>
+                    </div>
+                    <div class="terminal-body" id="terminalOutput">
+                        <div class="cmd-output-line">Microsoft Windows [Version 10.0.19045.3693]</div>
+                        <div class="cmd-output-line">(c) Microsoft Corporation. All rights reserved.</div>
+                        <div class="cmd-output-line"><br></div>
+                        <div class="cmd-output-line">Type 'help' for available commands or 'info' for system status.
+                        </div>
+                        <div class="cmd-output-line"><br></div>
+
+                        <div class="cmd-input-line">
+                            <span class="cmd-prompt">C:\Users\China00></span>
+                            <input type="text" class="cmd-input" id="cmdInput" autocomplete="off" spellcheck="false">
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Intro / About -->
+            <div class="info-card glass-panel reveal">
+                <h3 class="section-title"><i class="fas fa-user-astronaut"></i> System Initialize</h3>
+                <div class="intro-text">
+                    Hello! I'm <strong>China00</strong>, a Full-Stack developer passionate about building
+                    high-performance web applications and modern user interfaces.
+                    <br><br>
+                    I combine creative design with solid engineering to deliver premium user experiences.
+                    <em style="color:var(--c-hot); display:block; margin-top:10px; font-size: 0.9em;">
+                        WARNING: These projects are open source and may be harmful. Use them responsibly and with
+                        awareness of your actions.
+                    </em>
+                </div>
+
+                <h4 style="margin-top:20px; color:var(--c-secondary)">Quick Skills</h4>
+                <div class="skills-grid">
+                    <span class="skill-tag">HTML5</span>
+                    <span class="skill-tag">CSS3</span>
+                    <span class="skill-tag">JavaScript</span>
+                    <span class="skill-tag">Node.js</span>
+                    <span class="skill-tag">Python</span>
+                    <span class="skill-tag">PHP</span>
+                    <span class="skill-tag">C++</span>
+                    <span class="skill-tag">Lua</span>
+                    <span class="skill-tag">C#</span>
+                    <span class="skill-tag">Java</span>
+                    <span class="skill-tag">C</span>
+                    <span class="skill-tag">Linux</span>
+                    <span class="skill-tag">pascal</span>
+                    <span class="skill-tag">go</span>
+                    <span class="skill-tag">ASM</span>
+                    <span class="skill-tag">Go (Golang)</span>
+                    <span class="skill-tag">Rust</span>
+                    <span class="skill-tag">Swift</span>
+                    <span class="skill-tag">Kotlin</span>
+                    <span class="skill-tag">PHP</span>
+                    <span class="skill-tag">TypeScript</span>
+                    <span class="skill-tag">Ruby</span>
+                    <span class="skill-tag">Perl</span>
+                    <span class="skill-tag">R</span>
+                    <span class="skill-tag">Julia</span>
+                    <span class="skill-tag">D</span>
+                    <span class="skill-tag">MATLAB</span>
+                    <span class="skill-tag">Ada</span>
+                    <span class="skill-tag">VHDL</span>
+                    <span class="skill-tag">Haskell</span>
+                </div>
+            </div>
+
+        </div>
+
+        <!-- EXPERIENCE SECTION -->
+        <div class="experience-section glass-panel reveal delay-100">
+            <h3 class="section-title"><i class="fas fa-history"></i> Execution Log</h3>
+
+            <div class="timeline-item">
+                <h4><i class="fab fa-js"></i> Front-end Developer</h4>
+                <span class="timeline-time">2019 - 2023</span>
+                <p class="timeline-desc">Developed and maintained Backend systems using Node.js & MongoDB. Responsible
+                    for UI using React/Vue.</p>
+            </div>
+
+            <div class="timeline-item">
+                <h4><i class="fas fa-graduation-cap"></i> Student & Freelancer</h4>
+                <span class="timeline-time">2019 - Present</span>
+                <p class="timeline-desc">Participated in E-commerce projects, focusing on performance optimization and
+                    user interaction.</p>
+            </div>
+        </div>
+
+        <!-- PROJECTS SECTION -->
+        <div class="project-section glass-panel reveal delay-200">
+            <h3 class="section-title"><i class="fas fa-project-diagram"></i> Deployed Modules</h3>
+
+            <div class="project-grid">
+                <!-- Project 1 -->
+                <div class="project-card" data-tilt>
+                    <div class="project-title">Game Scripting</div>
+                    <div class="project-tech">
+                        <span>Lua</span>
+                        <span>C++</span>
+                        <span>Optimization</span>
+                    </div>
+                    <p class="timeline-desc">Custom game scripts with high-performance velocity optimization. Deployed
+                        for community use.</p>
+                </div>
+
+                <!-- Project 2 -->
+                <div class="project-card" data-tilt>
+                    <div class="project-title">NetSec Analysis Tool</div>
+                    <div class="project-tech">
+                        <span>Python</span>
+                        <span>Network</span>
+                        <span>Security</span>
+                    </div>
+                    <p class="timeline-desc">Tools for analyzing network vulnerabilities and stress testing (Educational
+                        Purpose).</p>
+                </div>
+
+                <!-- Project 3 -->
+                <div class="project-card" data-tilt>
+                    <div class="project-title">Automation Bot</div>
+                    <div class="project-tech">
+                        <span>Automation</span>
+                        <span>Requests</span>
+                        <span>Multi-threading</span>
+                    </div>
+                    <p class="timeline-desc">Automated account management and cloud phone interaction tools.</p>
+                </div>
+            </div>
+        </div>
+
+    </div>
+
+    <footer class="footer">
+        <div><i class="fas fa-rocket"></i> EXPERIENCE THE FUTURE <i class="fas fa-rocket"></i></div>
+        <div style="font-size: 0.8rem; margin-top: 10px; opacity: 0.6;">© 2026 China00 System</div>
+    </footer>
+</body>
+
+</html>
